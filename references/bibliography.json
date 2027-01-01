@@ -1,0 +1,32 @@
+[
+  {
+    "authors": "John Watrous",
+    "title": "The Theory of Quantum Information (2018)",
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf",
+    "relation": "Sections 2.2 and 4.1.3 give channel representations and the Schur multiplier criterion used in the moving-basis argument."
+  },
+  {
+    "authors": "Michael M. Wolf and J. Ignacio Cirac",
+    "title": "Dividing Quantum Channels",
+    "url": "https://arxiv.org/abs/math-ph/0611057",
+    "relation": "Channel divisibility admits several formulations. Here we require a continuous path on a fixed register with CPTP propagators."
+  },
+  {
+    "authors": "Alireza Seif, Moein Malekakhlagh, Swarnadeep Majumder and Luke C. G. Govia",
+    "title": "Single snapshot non-Markovianity of Pauli channels",
+    "url": "https://arxiv.org/abs/2602.13145",
+    "relation": "Analyzes Pauli generators and the occurrence of negative rates. The testing question here prices an unknown planted interaction against a composite null and permits moving intermediate bases."
+  },
+  {
+    "authors": "Waqas Parvaiz et al.",
+    "title": "Polynomial Matrix Inequalities for the Identification of Markovian Open Quantum Systems",
+    "url": "https://arxiv.org/abs/2612.00808",
+    "relation": "Optimizes generator fits with physical constraints. We use independent samples of a single endpoint and derive the minimax error in a specified local family."
+  },
+  {
+    "authors": "Ery Arias-Castro, Emmanuel J. Candès and Yaniv Plan",
+    "title": "Global Testing under Sparse Alternatives: ANOVA, Multiple Comparisons and the Higher Criticism",
+    "url": "https://candes.su.domains/publications/downloads/GlobalTesting.pdf",
+    "relation": "Context for scan tests under sparsity. The proof here uses bounded product scores on overlapping sets and explicitly handles correlated divisible nulls."
+  }
+]
