@@ -6,7 +6,7 @@ For a subset S write λ_S = E ∏_(i in S) Xᵢ, with λ_empty = 1. The snapshot
 
 Select a k-set K and vary only the basis bits on K, fixing the others. Suppose λ_S > 0 for every S contained in K. A necessary condition for the null is
 
-> `D_K = 2^(−k) Σ_(S ⊆ K) (−1)^|S| log λ_S ≥ 0.`
+> D\_K = 2\^(−k) Σ\_(S ⊆ K) (−1)\^\|S\| log λ\_S ≥ 0.
 
 To prove this, any two full basis projectors are perfectly distinguishable at the endpoint. Trace-distance contraction through the propagators forces their intermediate images to have orthogonal supports at all times. There are as many such images as dimensions, so each is a pure state and together they form a moving orthonormal basis. Use the entire basis in this dimension argument, then restrict to the selected strings.
 
@@ -24,7 +24,7 @@ Choose h_x = (−1) raised to the Hamming weight of x on K. Each difference mask
 
 On P_K the moments over proper subsets are products of means. At K the product is changed by (−1)^(k+1) η ∏ σᵢ. All are positive eventually. The alternating sum cancels the product contribution for k ≥ 2, giving
 
-> `D_K = (−1)^k 2^(−k) log(1 + (−1)^(k+1) η ∏_(i in K) σᵢ/μᵢ) < 0.`
+> D\_K = (−1)\^k 2\^(−k) log(1 + (−1)\^(k+1) η ∏\_(i in K) σᵢ/μᵢ) \< 0.
 
 Here the product is of the ratios. This sign rules out the entire null. For the upper bound on risk we need only necessity, locally on candidate sets whose moments are positive.
 
