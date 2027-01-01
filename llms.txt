@@ -1,0 +1,14 @@
+# Detecting a hidden violation of quantum divisibility
+
+How many uses of one channel snapshot detect a hidden many-body violation of continuous CP divisibility? For an unknown k-site phase-flip correlation with all lower margins unchanged, product probes attain the sharp Gaussian minimax detection window against every continuously CP-divisible phase-flip endpoint.
+
+Use README.md for the headline and qualifications. Follow the argument in this order.
+
+- science/model.md — The snapshot experiment. Define the channel, the hard family and the minimax risk.
+- science/obstruction.md — Why arbitrary intermediate controls cannot hide the sign. Turn an endpoint constraint into a witness on any selected sites.
+- science/scan.md — A scan protected against correlated nulls. Estimate the local means, restrict to near-product margins and calibrate the false-alarm probability.
+- science/mixture.md — Why a joint quantum test cannot improve the window. Recover the full Gaussian risk from a truncated mixture even when the candidate sets overlap.
+
+- learning/README.md and learning/MILESTONES.md — prerequisite translation, worked example and dependencies.
+- references/README.md and references/bibliography.json — source attribution and comparison limits.
+- verification/README.md and verification/check.py — reproducible finite diagnostics. Refer to the scientific proofs for general claims.
